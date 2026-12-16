@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f5f8fc">
+    <meta name="description" content="DELTA ZONE ANARXIYA serveri uchun ranklar va tokenlar.">
+    <title>DELTA ZONE — Donate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="ANARXIYA bosh sahifa" data-page-link="home">
+          <img class="brand-logo" src="img/Premium_logo_for_DZ_2K_202607262336.jpeg" alt="DELTA ZONE logotipi">
+          <span class="brand-copy">
+            <span class="brand-name">DELTA <span>ZONE</span></span>
+            <span class="brand-caption">ANARXIYA</span>
+          </span>
+        </a>
+        <a class="donate-pill" href="https://t.me/Akbar_vc" target="_blank" rel="noreferrer">
+          <span class="donate-pill-icon" aria-hidden="true">✦</span>
+          <span>Donate qilish</span>
+          <span class="pill-arrow" aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main>
+        <section class="store-home" data-page="home" aria-labelledby="home-title">
+          <div class="home-heading">
+            <div class="home-eyebrow"><span class="home-eyebrow-mark"></span> DELTA ZONE DONATE</div>
+            <h1 id="home-title">⚔️ ANARXIYA</h1>
+            <p>Davom etish uchun bo‘limni tanlang</p>
+          </div>
+          <nav class="category-list" aria-label="Do‘kon bo‘limlari">
+            <button class="category-card" type="button" data-page-link="ranks" aria-controls="panel-ranks">
+              <span class="category-icon rank-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="category-copy">
+                <span class="category-title">🏆 Ranklar</span>
+                <span class="category-description">9 ta rank · 30 kunlik va har doimgi</span>
+              </span>
+              <span class="category-arrow" aria-hidden="true">›</span>
+            </button>
+            <button class="category-card" type="button" data-page-link="cases" aria-controls="panel-cases">
+              <span class="category-icon case-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 8.5h16v11H4v-11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 5.5h18v3H3v-3ZM12 5.5v14M12 5.5H8.5a2 2 0 1 1 2-2c0 1.1 1.5 2 1.5 2Zm0 0h3.5a2 2 0 1 0-2-2c0 1.1-1.5 2-1.5 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="category-copy">
+                <span class="category-title">🎁 Donate case</span>
+                <span class="category-description">20 000 so‘m</span>
+              </span>
+              <span class="category-arrow" aria-hidden="true">›</span>
+            </button>
+            <button class="category-card" type="button" data-page-link="tokens" aria-controls="panel-tokens">
+              <span class="category-icon token-category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="m12 2.8 2.6 6.6 6.6 2.6-6.6 2.6-2.6 6.6-2.6-6.6-6.6-2.6 6.6-2.6L12 2.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="category-copy">
+                <span class="category-title">✦ Tokenlar</span>
+                <span class="category-description">7 ta token paketi mavjud</span>
+              </span>
+              <span class="category-arrow" aria-hidden="true">›</span>
+            </button>
+          </nav>
+          <div class="home-note"><span class="home-note-dot"></span> Sening sarguzashting shu yerdan boshlanadi</div>
+        </section>
+
+        <section class="detail-page token-panel" id="panel-cases" data-page="cases" aria-labelledby="cases-title" hidden>
+          <button class="back-link" type="button" data-page-link="home"><span aria-hidden="true">←</span> ANARXIYA</button>
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">DO‘KON <span>/</span> DONATE CASE</div>
+              <h2 id="cases-title">Donate <span>case</span></h2>
+              <p>Case narxi: 20 000 so‘m. Promo kod bo‘lsa, 20% chegirma qo‘llanadi.</p>
+            </div>
+          </div>
+          <div class="case-offer">
+            <span class="case-offer-icon" aria-hidden="true">🎁</span>
+            <span class="case-offer-copy">
+              <strong>Donate case</strong>
+              <small>Server ichidagi maxsus imkoniyatlar</small>
+            </span>
+            <strong class="case-offer-price">20 000 so‘m</strong>
+          </div>
+          <form class="order-form" id="case-order-form">
+            <div class="order-form-heading">
+              <div class="order-emblem case-order-emblem" aria-hidden="true">🎁</div>
+              <div class="order-copy">
+                <strong>Case buyurtmasi</strong>
+                <span>Minecraft nickingizni kiriting va buyurtmani yuboring.</span>
+              </div>
+            </div>
+            <div class="order-form-fields">
+              <label class="nick-field" for="case-minecraft-username">
+                <span>Minecraft nickingiz</span>
+                <input
+                  id="case-minecraft-username"
+                  name="minecraft-username"
+                  type="text"
+                  inputmode="text"
+                  minlength="3"
+                  maxlength="16"
+                  pattern="[A-Za-z0-9_]{3,16}"
+                  placeholder="Masalan: DeltaPlayer"
+                  autocomplete="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  aria-describedby="case-nickname-help"
+                  required
+                >
+                <small id="case-nickname-help">3–16 belgi: lotin harflari, raqam va _</small>
+              </label>
+              <label class="promo-field" for="case-promo-code">
+                <span>Promo kod (ixtiyoriy)</span>
+                <input id="case-promo-code" name="promo-code" type="text" maxlength="24" placeholder="Kodni kiriting" autocomplete="off" autocapitalize="characters" aria-describedby="case-promo-help">
+                <small id="case-promo-help">Maxsus promo kod bo‘lsa, shu yerga kiriting</small>
+              </label>
+              <div class="order-summary" aria-live="polite">
+                <span>Tanlangan buyurtma</span>
+                <strong id="case-order-summary">Donate case</strong>
+                <small id="case-order-discount">Jami: 20 000 so‘m</small>
+              </div>
+            </div>
+            <div class="order-form-actions">
+              <p id="case-order-help">Minecraft nickingizni kiriting.</p>
+              <button class="order-submit" id="case-order-submit" type="submit" disabled>
+                <span>Admin bilan buyurtma</span><span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="payment-note">Telegramda tayyor xabar ochiladi. To‘lovni admin bilan kelishasiz.</p>
+          </form>
+        </section>
+
+        <section class="detail-page" id="panel-ranks" data-page="ranks" aria-labelledby="ranks-title" hidden>
+          <button class="back-link" type="button" data-page-link="home"><span aria-hidden="true">←</span> ANARXIYA</button>
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">DO‘KON <span>/</span> RANKLAR</div>
+              <h2 id="ranks-title">O‘z darajangni <span>tanla</span></h2>
+              <p>Ranklar uchun oldindan buyurtma ochiq.</p>
+            </div>
+            <div class="price-note"><span class="note-icon">◷</span> Amal qilish muddati: <b id="rank-duration-value">30 kun</b></div>
+          </div>
+
+          <div class="term-switch" role="group" aria-label="Rank amal qilish muddati">
+            <button type="button" class="term-option is-selected" data-term="monthly" aria-pressed="true">
+              <span>30 KUNLIK</span><small>Muddatli rank</small>
+            </button>
+            <button type="button" class="term-option" data-term="forever" aria-pressed="false">
+              <span>HAR DOIMGI</span><small>Bir martalik xarid</small>
+            </button>
+            <span class="term-highlight" aria-hidden="true"></span>
+          </div>
+
+          <div class="rank-grid" id="rank-grid" aria-live="polite"></div>
+
+          <form class="order-form" id="rank-order-form">
+            <div class="order-form-heading">
+              <div class="order-emblem" aria-hidden="true">DZ</div>
+              <div class="order-copy">
+                <strong>Donate buyurtmasi</strong>
+                <span>Rank va muddatni tanlab, Minecraft nickingizni kiriting.</span>
+              </div>
+            </div>
+            <div class="order-form-fields">
+              <label class="nick-field" for="minecraft-username">
+                <span>Minecraft nickingiz</span>
+                <input
+                  id="minecraft-username"
+                  name="minecraft-username"
+                  type="text"
+                  inputmode="text"
+                  minlength="3"
+                  maxlength="16"
+                  pattern="[A-Za-z0-9_]{3,16}"
+                  placeholder="Masalan: DeltaPlayer"
+                  autocomplete="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  aria-describedby="nickname-help"
+                  required
+                >
+                <small id="nickname-help">3–16 belgi: lotin harflari, raqam va _</small>
+              </label>
+              <label class="promo-field" for="rank-promo-code">
+                <span>Promo kod (ixtiyoriy)</span>
+                <input id="rank-promo-code" name="promo-code" type="text" maxlength="24" placeholder="Kodni kiriting" autocomplete="off" autocapitalize="characters" aria-describedby="rank-promo-help">
+                <small id="rank-promo-help">Maxsus promo kod bo‘lsa, shu yerga kiriting</small>
+              </label>
+              <div class="order-summary" aria-live="polite">
+                <span>Tanlangan buyurtma</span>
+                <strong id="order-summary">Avval rank tanlang</strong>
+                <small id="order-discount"></small>
+              </div>
+            </div>
+            <div class="order-form-actions">
+              <p id="order-help">Rankni tanlab, Minecraft nickingizni kiriting.</p>
+              <button class="order-submit" id="order-submit" type="submit" disabled>
+                <span>Admin bilan buyurtma</span><span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="payment-note">Keyingi qadamda Telegramda tayyor xabar ochiladi. To‘lovni admin bilan kelishasiz.</p>
+          </form>
+        </section>
+
+        <section class="detail-page token-panel" id="panel-tokens" data-page="tokens" aria-labelledby="tokens-title" hidden>
+          <button class="back-link" type="button" data-page-link="home"><span aria-hidden="true">←</span> ANARXIYA</button>
+          <div class="section-heading">
+            <div>
+              <div class="section-kicker">DO‘KON <span>/</span> TOKENLAR</div>
+              <h2 id="tokens-title">Token <span>paketlari</span></h2>
+              <p>Ko‘proq token — serverda ko‘proq imkoniyat.</p>
+            </div>
+          </div>
+          <div class="token-grid" id="token-grid" role="group" aria-label="Token paketini tanlang"></div>
+          <form class="order-form" id="token-order-form">
+            <div class="order-form-heading">
+              <div class="order-emblem token-order-emblem" aria-hidden="true">✦</div>
+              <div class="order-copy">
+                <strong>Token buyurtmasi</strong>
+                <span>Paketni tanlang va Minecraft nickingizni kiriting.</span>
+              </div>
+            </div>
+            <div class="order-form-fields">
+              <label class="nick-field" for="token-minecraft-username">
+                <span>Minecraft nickingiz</span>
+                <input
+                  id="token-minecraft-username"
+                  name="minecraft-username"
+                  type="text"
+                  inputmode="text"
+                  minlength="3"
+                  maxlength="16"
+                  pattern="[A-Za-z0-9_]{3,16}"
+                  placeholder="Masalan: DeltaPlayer"
+                  autocomplete="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                  aria-describedby="token-nickname-help"
+                  required
+                >
+                <small id="token-nickname-help">3–16 belgi: lotin harflari, raqam va _</small>
+              </label>
+              <label class="promo-field" for="token-promo-code">
+                <span>Promo kod (ixtiyoriy)</span>
+                <input id="token-promo-code" name="promo-code" type="text" maxlength="24" placeholder="Kodni kiriting" autocomplete="off" autocapitalize="characters" aria-describedby="token-promo-help">
+                <small id="token-promo-help">Maxsus promo kod bo‘lsa, shu yerga kiriting</small>
+              </label>
+              <div class="order-summary" aria-live="polite">
+                <span>Tanlangan buyurtma</span>
+                <strong id="token-order-summary">Avval paket tanlang</strong>
+                <small id="token-order-discount"></small>
+              </div>
+            </div>
+            <div class="order-form-actions">
+              <p id="token-order-help">Paketni tanlab, Minecraft nickingizni kiriting.</p>
+              <button class="order-submit" id="token-order-submit" type="submit" disabled>
+                <span>Admin bilan buyurtma</span><span aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="payment-note">Telegramda tayyor xabar ochiladi. To‘lovni admin bilan kelishasiz.</p>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-brand"><span class="footer-mark">DZ</span><span>DELTA ZONE <i>ANARXIYA</i></span></div>
+        <div class="footer-links">
+          <a href="https://t.me/Akbar_vc" target="_blank" rel="noreferrer">@Akbar_vc</a>
+          <a href="https://t.me/DZ_team1" target="_blank" rel="noreferrer">Telegram kanal <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="footer-note">Sening sarguzashting shu yerdan boshlanadi.</div>
+      </footer>
+    </div>
+  </body>
+</html>
